@@ -1,0 +1,6 @@
+# ninja log v6
+17	228	8196658727113481	CMakeFiles/CovidRiskAnalysis.dir/src/QuickSort.cpp.obj	7c4ee4693297005f
+4	684	8196658727027539	CMakeFiles/CovidRiskAnalysis.dir/src/main.cpp.obj	c4bfd6c15af1a692
+13	751	8196658727113481	CMakeFiles/CovidRiskAnalysis.dir/src/FileManager.cpp.obj	8c0162778116a19e
+25	765	8196658727227766	CMakeFiles/CovidRiskAnalysis.dir/src/RiskService.cpp.obj	be88bb48272e08fb
+765	1040	8196658734629764	CovidRiskAnalysis.exe	98287b2cdd4294c5
